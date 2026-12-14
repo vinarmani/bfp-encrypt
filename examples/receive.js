@@ -1,6 +1,6 @@
 const BfpEncrypt = require('../lib/BfpEncrypt');
 
-const recipientWif = 'KwR6LVssEsTNV238wDCqhAbtvRquNWg8425AkujYDe5pRrMg1LjE'; // Address = bitcoincash:qqcrlpjfkjwaep56c42fnlhj3uancz8wsgr36ajq2z
+const recipientWif = 'KwR6LVssEsTNV238wDCqhAbtvRquNWg8425AkujYDe5pRrMg1LjE'; // Address = ecash:qqcrlpjfkjwaep56c42fnlhj3uancz8wsg6uwkf6v4
 const bfpUri = 'bitcoinfile:afe0cacba2635eb0696f353f31eabf01232695c092fc24f2da98eaf2ba355b87';
 
 (async function(){
