@@ -1,10 +1,10 @@
 {
   "name": "bfp-encrypt",
-  "version": "0.0.3",
-  "description": "Node.js library to encrypt and decrypt data using the Bitcoin File Protocol on Bitcoin Cash",
+  "version": "1.0.0",
+  "description": "Node.js library to encrypt and decrypt data using the Bitcoin File Protocol on eCash (XEC)",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test --experimental-test-coverage test/*.test.js"
   },
   "repository": {
     "type": "git",
@@ -17,10 +17,12 @@
   },
   "homepage": "https://github.com/vinarmani/bfp-encrypt#readme",
   "dependencies": {
-    "axios": "^0.19.2",
-    "bitbox-sdk": "^8.11.2",
-    "bitcoinfiles-node": "^0.5.4",
-    "eccrypto-js": "^4.5.2",
-    "wif": "^2.0.6"
+    "bcash": "git+https://github.com/badger-cash/bcash.git#v3.0.2-ecash",
+    "bcrypto": "git+https://github.com/bcoin-org/bcrypto.git#semver:~5.5.2",
+    "bitcoinfiles-node": "git+https://github.com/vinarmani/bitcoinfiles-node.git#3cb835dda52648286bf228462268356f00db8d84"
+  },
+  "resolutions": {
+    "nan": "^2.23.0",
+    "tar": "^8.0.2"
   }
 }
